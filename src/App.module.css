@@ -1,0 +1,36 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  padding: 14px 24px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.link {
+  color: #888;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: #333;
+}
+
+.linkActive {
+  composes: link;
+  color: #333;
+}
+
+.main {
+  flex: 1;
+  padding: 32px 20px;
+}

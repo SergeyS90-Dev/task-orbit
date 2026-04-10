@@ -1,0 +1,32 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  margin-bottom: 6px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  list-style: none;
+  transition: border-color 0.3s ease;
+}
+
+.item:hover {
+  border-color: #ccc;
+}
+
+.text {
+  cursor: pointer;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.text:hover {
+  color: #666;
+}
+
+.textDone {
+  composes: text;
+  text-decoration: line-through;
+  color: #bbb;
+}

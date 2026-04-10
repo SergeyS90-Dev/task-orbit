@@ -1,0 +1,46 @@
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 40px 32px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 28px;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.statNumber {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: #999;
+}

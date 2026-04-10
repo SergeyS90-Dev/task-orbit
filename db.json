@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Изучить React Router",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Настроить JSON Server",
+      "completed": true
+    },
+    {
+      "id": "4",
+      "title": "Добавить анимации framer-motion",
+      "completed": true
+    },
+    {
+      "id": "5",
+      "title": "Развернуть проект на Vercel",
+      "completed": false
+    },
+    {
+      "title": "Новая задача",
+      "completed": true,
+      "id": "oj0oWwIqqNg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
